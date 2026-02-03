@@ -1,0 +1,105 @@
+.row {
+  display: grid;
+  grid-template-columns: 70px 1fr 45px 80px auto;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.row.active {
+  background: rgba(6, 182, 212, 0.08);
+  border-radius: 6px;
+  padding: 4px 6px;
+}
+
+.label {
+  color: var(--text-muted);
+  text-transform: capitalize;
+}
+
+.barWrap {
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.bar.low {
+  background: var(--green);
+}
+.bar.medium {
+  background: var(--yellow);
+}
+.bar.high {
+  background: var(--red);
+}
+
+.value {
+  font-family: var(--font-mono);
+  color: var(--text);
+}
+
+.count {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.editBtn {
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  background: var(--accent);
+  color: var(--bg-dark);
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.editBtn:hover {
+  background: var(--accent-dim);
+}
+
+.editForm {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.input {
+  width: 60px;
+  padding: 4px 6px;
+  font-size: 0.75rem;
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+}
+
+.saveBtn {
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  background: var(--green);
+  color: var(--bg-dark);
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.saveBtn:hover {
+  filter: brightness(1.1);
+}
+
+@media (max-width: 600px) {
+  .row {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.25rem;
+  }
+  .barWrap {
+    grid-column: 1 / -1;
+  }
+}

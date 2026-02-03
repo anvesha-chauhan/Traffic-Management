@@ -1,0 +1,73 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.lights {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 10px;
+  background: #0f172a;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.bulb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  opacity: 0.25;
+  transition: opacity 0.2s, box-shadow 0.2s;
+}
+
+.bulb.green {
+  background: var(--green);
+}
+.bulb.yellow {
+  background: var(--yellow);
+}
+.bulb.red {
+  background: var(--red);
+}
+
+.bulb.on {
+  opacity: 1;
+  box-shadow: 0 0 12px currentColor;
+}
+
+.bulb.green.on {
+  color: var(--green);
+}
+.bulb.yellow.on {
+  color: var(--yellow);
+}
+.bulb.red.on {
+  color: var(--red);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.direction {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.duration {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.countdown {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-family: var(--font-mono);
+}
